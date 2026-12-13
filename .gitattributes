@@ -1,0 +1,9 @@
+*.md text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.html text eol=lf linguist-generated=true
+assets/type.css linguist-generated=true
+previews/*.png binary

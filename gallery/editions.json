@@ -1,0 +1,428 @@
+{
+  "receipt-expense-tracker": {
+    "revision": "ece57bceebac9df718cd4c9311ba409451875ba1",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "a167621874796863223a5d16cd8a67256ec5bb2e5d41019a33ebb47fe959b1ef"
+    }
+  },
+  "civic-atlas": {
+    "revision": "16677f5f4b8f68af4487b15acf2349b8be2a4549",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "3eca3e6f3609f454a778071744c2aaef6cac5b45390a29d1ba66041250202ef0"
+    }
+  },
+  "cote-coach": {
+    "revision": "574d6dabf413b85f4854b8586aebde7e036709b3",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "3e42cfb106cacc55edaeba1cbe80b8c566cfb7d618d2651561f152dee827a17b"
+    }
+  },
+  "Random-Receipy": {
+    "revision": "34efec13de8fc4c2a6b46bc26fd3fd87bc42d2a2",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "03a0d9bcd67ed5592f1bef226eceb5cfd21a32cdb64fe36b4cda5419daee15bc"
+    },
+    "html": {
+      "path": "portable/hangeureut.html",
+      "filename": "hangeureut.html",
+      "digest": "4fd93c6350a9f8570e5f5963ebe4e2087f0d7af6fbd50dedf663f07408bf0816",
+      "size": 316778
+    }
+  },
+  "PingBoard": {
+    "revision": "e62811294ad9901d75406e5c92a7a10a57ca8c36",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "c7473f3d93b3ea1bbaf9899dc956d5a6db3c640b07d3e4e5f3cb61e40263464d"
+    }
+  },
+  "ScheduleSmart": {
+    "revision": "d0cefd02b8d3c9b8e824c0331606c1361da07ab5",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "8059ab857c50477b2786a7b892a9001aebecfc8c29fb59dd145b0c96ff5ca580"
+    }
+  },
+  "shortenURL": {
+    "revision": "f29b7930a571acf2346784dd2138fcac444a882d",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "1c9f410e5072332d81c5e6b2b3944437a6240e6a6ae74887a279e730efcbbabc"
+    }
+  },
+  "web_term": {
+    "revision": "ae65a3eaed91ee8424590742c745e39555f27568",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "0d7d64d57007b1ef953ea5b3f6ab9a9fef894f9d3dec86d9fb8e320dd1ef010d"
+    }
+  },
+  "Silver-Random-30": {
+    "revision": "9875928e41282fc2bcf5668801ccbfbba2b7061f",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "874df543daef0147109625cbb81b8563599ae31370c5320314852ff6545d68b7"
+    }
+  },
+  "voicepad": {
+    "revision": "f5e67ad107c194d063fa7835ad1155f737340a69",
+    "preview": {
+      "width": 1080,
+      "height": 780,
+      "digest": "ea182d8b2221e546494bcda7ca7c8d81b1930cdec55b6056e2fea01ff1dc3cf3"
+    }
+  },
+  "exp": {
+    "revision": "5e143e3b438e39c127a66624a46e6bccd9a47226",
+    "preview": {
+      "width": 1340,
+      "height": 930,
+      "digest": "291946d23333f9b2c7b8f2158ba47dec3cbbf29ad5cec9242ce2196efeaaf18a"
+    }
+  },
+  "KakaoPrivacy": {
+    "revision": "11373b44038ca0e3f508bea706ce5dc8bbcd52c8",
+    "preview": {
+      "width": 462,
+      "height": 394,
+      "digest": "58d8d660989692a973cbf64f8465b4be121279042d3bfd0f0a8e276d119f7e36"
+    }
+  },
+  "temp_chatbot": {
+    "revision": "dccc572fee4fa3acd81d83649af9af0b2efd1766",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "357d3f4f1f43014afdf71196396d498e5d87ac1951e2fe7bcd8dbeaf1fac439e"
+    }
+  },
+  "voice_temp": {
+    "revision": "fc8cc5b20c10edd380a7246641286e6ccaa6ac9c",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "1dec8b366376879357c823ec21b60cb2752c74ab2398ba7cfe77d1fdf2177c8f"
+    }
+  },
+  "Ensemble_creation": {
+    "revision": "b3d968b1be9065ac310efbf2e9ea79949ea90965",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "a63035cc06113efca07961245a06221396d9eae334fc08912dff3d24f95caeb2"
+    },
+    "html": {
+      "path": "portable/Hanbatang.html",
+      "filename": "Hanbatang.html",
+      "digest": "89bad0289b01ee565403e281ef720d009bb24655ac89d40ac2b0deff6b7593f0",
+      "size": 95337
+    }
+  },
+  "Ensemble_creation2": {
+    "revision": "a214e49c568f31d3a86a26007bd83fa90d8e4319",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "d0c2cf7ae5b88938154cc095e82a54f1ce5a51e7b8f06c1e74c7e970e7470ed1"
+    }
+  },
+  "wave": {
+    "revision": "0b0103a2b567b6a32e29e4c80f4f038155768e24",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "396a5409466af0fcc97389eb3cf6702be1f11d24a812476efa595054ab383337"
+    }
+  },
+  "vibe-coding-hackton2": {
+    "revision": "d88b0eefef77a81c82f64fc71c905904cb48581d",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "c603d0d4c696ed14ebd165fc0a8b640626fe58bf3d55224f8964284d6669d8c7"
+    },
+    "html": {
+      "path": "portable/BadaBusan.html",
+      "filename": "BadaBusan.html",
+      "digest": "0fc7cced40ed477c20db5a85d357dd49921d79ac8cd47389085810535ac997f0",
+      "size": 87285
+    }
+  },
+  "data_analize_python": {
+    "revision": "ef92563d03f6f224ea7db6340fb590bd89e845ea",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "d88c5c0ae6c66cc1a8349ca331f0a7576981700ac2b86adaf38bf0e17357bc96"
+    }
+  },
+  "lol_data_analyze": {
+    "revision": "c586eb262ec7fd8499fa436fb5ea38a3228c43c4",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "a0c868cc432d24e8bbcc2cf35c283e464ae467cbc186e2e3586279892e6daba2"
+    }
+  },
+  "LOL_Data_Analysis": {
+    "revision": "e80c798f471290c845fe9b16460314b8847bf63d",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "e0f356ded5e3f15774907900e29c8fe69d63e0677fe6c93adeeece96d40e68ff"
+    },
+    "html": {
+      "path": "portable/PickNote.html",
+      "filename": "PickNote.html",
+      "digest": "55cc0613b0fa1b0f35c722da760b878f493a5500322da0c66cd40348e72adba7",
+      "size": 82243
+    }
+  },
+  "streamlit_pairy": {
+    "revision": "01fe0e6e77a0e454f2b313ea2cf2828064cbd7da",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "bd58d6e2b447b2e8f3ce85a65c35622dea93e165ed7568cb3fd632f9a9316c76"
+    }
+  },
+  "k8s-orchestrator": {
+    "revision": "058ae62bb9887e0009878ded74a492bfab45659d",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "63f4d6134d36d33f1b2bb0f6dd5bfe76c8974def582e94ccf7a1e62bb2afd63f"
+    }
+  },
+  "k8s_t": {
+    "revision": "08b7019adb80f3e530ab9a174b5bb735e7061794",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "76c1281533efb78ca202f6940b978aa5fab62c37acce86ef6296f1220bb90dc2"
+    },
+    "html": {
+      "path": "portable/ScaleNote.html",
+      "filename": "ScaleNote.html",
+      "digest": "4afc39714d6b370983b56ef58a866d8fcc1eeb4f9f011829d776d8d5bb5c6ecd",
+      "size": 77203
+    }
+  },
+  "k8s-network-simulation": {
+    "revision": "cafdef5eccd46d9e070417120105d2f46d212430",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "473af99c2fd9b1f3e0b9f05d130a08190966b201c7babb4f749467ac183207f8"
+    }
+  },
+  "Deploy": {
+    "revision": "e0279c7c0a02d92fd910bc6fc098425ea772cc9d",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "47913b8f0e081742965d8d054a853f5e2c0377b5346269188a1afcc3afc30ab1"
+    }
+  },
+  "Flask": {
+    "revision": "386587074019021ce55f33a0df36d55029d2f64a",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "f8ca86d9e5d9f0661d79084015f9c4dbfc7370ecebe0780e876f30b576df0bba"
+    }
+  },
+  "dacon-llm-starter": {
+    "revision": "e54a1c20bdca14159661ac3c440b4b4977b493d1",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "eaa670d8e9729ddff96cbeebefdf312ee6a1e1b67a6afbdac2ca97c5929325f4"
+    }
+  },
+  "portfolio": {
+    "revision": "9e29af241eaa688e4566627e2f77e4d5430754fa",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "7d9af909bbac94a9cd2d910ec8a25a0d82efd005fcac9bf5710b304fd6a294ee"
+    }
+  },
+  "PHJ2000.github.io": {
+    "revision": "4805c85f501925c0f8e2687a282d1661a1a39d2b",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "9906eec782dafd1e84b5cd9e360835655be066fdce0eafc7c4a5426b4245b604"
+    }
+  },
+  "os-make": {
+    "revision": "c9a37f8e956175df7c2a12dd85407086fb132081",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "4584e461c5661eada2e2793c5376a7108eee07698850396b06f5ed6c572e8aa5"
+    },
+    "html": {
+      "path": "index.html",
+      "filename": "Yeobaek.html",
+      "digest": "d02a4c28de816fc7ee767740f3243b4c5d7cb56f4e818ddfa74c9c627cabedef",
+      "size": 198308
+    }
+  },
+  "notes_cli": {
+    "revision": "7238140f390922c34a9881cc0a8a413b50f6e492",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "6a71a44c9e8112ec6975c3384c03e42da788ad773a418343bc9967d0fc5cdfd8"
+    }
+  },
+  "expert-bassoon-": {
+    "revision": "57a0fa59ba46f1714f41f2563a96db2867565322",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "c05592458f99189da65c79daf96717c95753a43988436e7a4c1c56ec5eee6af4"
+    },
+    "html": {
+      "path": "Haemada.html",
+      "filename": "Haemada.html",
+      "digest": "712f89ca31b760b7d60ec2f112ed793bfe002e6ddcd18860666902c02c52ad4c",
+      "size": 51598
+    }
+  },
+  "Deploy22": {
+    "revision": "1a44d76e148a4c20a41811312c7ad497df39cf1a",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "285c81caa8a026bedbe9c711febd7c9c7f543140fa225ad5591a8338e248773f"
+    }
+  },
+  "Algorithm-Challenge": {
+    "revision": "28f59d0e638efc84635ae89129ec20de2ecd0ca8",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "73960e05ae448d76643760a8e1b5da3ca2caf9e4e61645f74884af3ba9b3dc82"
+    },
+    "html": {
+      "path": "portable/Pulip.html",
+      "filename": "Pulip.html",
+      "digest": "648371f5cdb7502c95e23db3ae82be7fa16b8144bda01a738862ec4bff70adef",
+      "size": 11964937
+    }
+  },
+  "PCCP": {
+    "revision": "ca015d0741147e0e05aed416cc23c23c8a8db974",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "c55cdb875ab3da4782437778824921e9a6e46b3f433dfefa99368161da86a9a7"
+    },
+    "html": {
+      "path": "portable/Hankan.html",
+      "filename": "Hankan.html",
+      "digest": "fb6cc661c2a3cb6bbe47937ad93effd00493b7022f84a41cc9367e0f8080992a",
+      "size": 11835844
+    }
+  },
+  "Data_Mining": {
+    "revision": "f51bc246e2e6e172da76fd4125c30cd860aae07a",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "85cf7caaf2e9b20c00f07e61ab760271cba3bad628735dd1a679c52b6e9fc935"
+    },
+    "html": {
+      "path": "Semteo.html",
+      "filename": "Semteo.html",
+      "digest": "e17e3121e60415d66256062aef630b2bc30679102987a2cf47e2c2fd21c906f2",
+      "size": 2876815
+    }
+  },
+  "ai-paper-reviews": {
+    "revision": "13fe49ed0eb558ce623050679dc1813fdcc5e00f",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "032f36218b22226e3297b78670642c9bcf900af5f499a3df1b7ef25a042db7f1"
+    },
+    "html": {
+      "path": "Mitjul.html",
+      "filename": "Mitjul.html",
+      "digest": "9e5b38afb9ff6a4a3ca7c5975a2f9ddb0f72ee49a503bfe9107af2ef8018001d",
+      "size": 7233242
+    }
+  },
+  "learnGit1": {
+    "revision": "805cdd240baa1953924915eaa03da6125e1cb3d7",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "e57e7c071d8c229d1dc977348156451e29bc6557a8a963678872fb86a8d29468"
+    },
+    "html": {
+      "path": "Galpi.html",
+      "filename": "Galpi.html",
+      "digest": "9ece0d8eab13368548f81e22c0c53d40d1045902bca1086c807bd4000ffca702",
+      "size": 3149804
+    }
+  },
+  "learnGit2": {
+    "revision": "0db494c3a2f09b8821218f28593e8a1b2667c532",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "d71f6bf01680761f3d2bafa68d7b5c3a4766eaab0b033c6821f4be162fce2b4e"
+    },
+    "html": {
+      "path": "Itgi.html",
+      "filename": "Itgi.html",
+      "digest": "aa405868da97a3535429be1743850e73365336b7a99da5096c25f62c0c8d1397",
+      "size": 3111575
+    }
+  },
+  "Steamlit-Test": {
+    "revision": "385a46059197c2756a17415202e095774af09f9c",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "15306d25d864e35df39e39fdb533296a735536f156f9ae29be78708bb31972e4"
+    },
+    "html": {
+      "path": "Charim.html",
+      "filename": "Charim.html",
+      "digest": "573208006eb68c34a71f28ca79ac0136c93fff36dbf5e5f6768736b4ce1af4fc",
+      "size": 6140296
+    }
+  },
+  "test": {
+    "revision": "90351ee5130605a51b81635bd271cb5ff4ba057d",
+    "preview": {
+      "width": 1376,
+      "height": 930,
+      "digest": "1803c779eccd0a6b55d454c6dfb6560bcff9b1e3eae3c7977a13e4c611b7f99f"
+    },
+    "html": {
+      "path": "Yeoul.html",
+      "filename": "Yeoul.html",
+      "digest": "1fc655a3975273a0cedf0a13abeed09837b7e8f7260c772d0c82dde94658e229",
+      "size": 2846662
+    }
+  }
+}

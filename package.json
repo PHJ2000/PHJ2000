@@ -1,0 +1,19 @@
+{
+  "name": "phj2000-projects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "node gallery/build.mjs",
+    "check": "node gallery/build.mjs --check",
+    "test": "npm run check && node --test tests/*.test.mjs",
+    "browser": "node tests/browser.mjs",
+    "verify": "node gallery/verify.mjs",
+    "list": "node gallery/list.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.0"
+  }
+}

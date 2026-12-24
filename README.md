@@ -3,7 +3,7 @@
 Java와 Spring을 기반으로 업무 규칙을 데이터 구조와 API로 구현하고,
 테스트와 배포 절차를 통해 운영을 고려한 서비스로 만듭니다.
 
-📄 **[포트폴리오 보기](https://phj2000.github.io/portfolio/)** · [PDF](https://phj2000.github.io/portfolio/portfolio.pdf)
+📄 **[포트폴리오 보기 (PDF)](https://phj2000.github.io/portfolio/portfolio.pdf)** · [웹 버전](https://phj2000.github.io/portfolio/)
 
 ## Tech Stack
 
